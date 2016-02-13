@@ -18,7 +18,7 @@ It is created using a PHP code generator software called PHPMaker and the data i
 
 - My organization was using Excel spreadsheets to track all the information above and after a while it gets unwieldy. Experimented a lot with open source project management tools including Kanban but discovered that management wants something tailor made to the organization.
 
-- I am no coder being in infrastructure support but PHPMaker makes web database programming easy. You can see the list of the program [features] (http://www.hkvstore.com/phpmaker/features.asp)
+- I am no coder being in infrastructure support but PHPMaker makes web database programming easy. You can see the list of the program [features] (http://www.hkvstore.com/phpmaker/features.asp) here.
 
 
 ## System Requirements
