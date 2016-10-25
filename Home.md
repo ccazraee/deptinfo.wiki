@@ -45,5 +45,5 @@ You will need to install the Apache/MySQL/PHP stack and purchase a copy of PHPMa
 ## License
 You can use the codes here as a starting point for creating your own tracking database. The code is free but you have to purchase the PHPMaker license so that you can get all their cool extensions.
 
-Copyright © 2016 Azra'ee Mamat
+Copyright © 2016 Azra'ee bin Haji Mamat
 All rights reserved.
