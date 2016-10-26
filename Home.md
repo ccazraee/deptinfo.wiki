@@ -40,6 +40,8 @@ You will need to install the Apache/MySQL/PHP stack and purchase a copy of PHPMa
 ## Known bugs and feature requests
 - Bug tracker: <https://github.com/ccazraee/deptinfo/issues>
 
+## Contributors
+- Azraee Mamat & Mohd Zakwan Nawawi
 
 
 ## License
